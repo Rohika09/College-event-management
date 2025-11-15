@@ -1,7 +1,7 @@
-# College Event Management System
+# ANITS Event Management System
 
 ### Project Title: 
-**College Event Management System**
+**ANITS Event Management System**
 
 ### Role: 
 Developer
@@ -13,7 +13,7 @@ Developer
 - PHP
 
 ### Project Description:
-The **College Event Management System** is a web-based platform designed to streamline the process of event management for colleges. This system allows students to:
+The **ANITS Event Management System** is a web-based platform designed to streamline the process of event management for colleges. This system allows students to:
 
 - Create personalized profiles.
 - Browse through curated event listings.

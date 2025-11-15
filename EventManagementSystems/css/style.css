@@ -1,5 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Poppins:wght@400;600;700&display=swap');
+
+:root{
+  /* color system kept consistent with existing theme */
+  /* Primary color palette: slightly adjusted for better vibrancy & contrast */
+  --primary-900: #08263a; /* deep navy for headings (darker, more legible) */
+  --primary-700: #0a5a43; /* teal-green accent, keeps same 'green' family but fresher */
+  --muted: #6f7c82; /* slightly darker muted text for readability */
+  --white: #ffffff;
+  --surface: rgba(255,255,255,0.94);
+  --glass-bg: rgba(255,255,255,0.62);
+  --shadow-1: 0 8px 24px rgba(3,26,42,0.10);
+  --shadow-2: 0 18px 40px rgba(3,26,42,0.14);
+  --radius: 12px;
+  --ease: 220ms cubic-bezier(.2,.8,.2,1);
+  /* Accent colors used for buttons, highlights and active states */
+  --accent-1: #0b84a5; /* ocean-blue accent */
+  --accent-2: #0aa07f; /* teal accent to match college green tone */
+  --accent-gradient: linear-gradient(135deg,var(--accent-1),var(--accent-2));
+}
+
 body {
   overflow-x: hidden;
+  font-family: 'Inter', 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #2c3e50;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  background-clip: padding-box;
 }
 
 /*background image style for header*/
@@ -82,13 +108,50 @@ header .navbar-nav a:active {
 }
 
 header .navbar-header a {
-  color: #ecf0f1;
+  color: #0a0a0a;
 }
 
 header .navbar-nav .btn {
   color: black;
   padding-bottom: 5px;
   margin: 8px 0px;
+}
+
+/* Make specific nav links look like buttons with black text */
+header .navbar-nav > li > a.button-link {
+  background: #fff;
+  color: #000 !important;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: transform 150ms ease, box-shadow 150ms ease, background 150ms ease;
+  display: inline-block;
+  border: 1px solid rgba(0,0,0,0.12);
+}
+header .navbar-nav > li > a.button-link:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  text-decoration: none;
+  background: #fafafa;
+}
+
+/* small gap between the boxed nav buttons */
+header .navbar-nav > li + li > a.button-link {
+  margin-left: 8px;
+}
+
+/* position login button slightly to the top-right and match other buttons */
+.btnlogout {
+  margin-left: 10px;
+}
+.login-link {
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+/* make nav area sit a bit higher inside the header */
+header .navbar {
+  padding-top: 8px;
+  padding-bottom: 10px;
 }
 
 header .navbar-nav .btn:hover,
@@ -104,6 +167,133 @@ header .navbar-nav .btn:active {
   text-align: center;
   margin-top: 50px;
   text-shadow: 2px 2px black;
+}
+
+/* Front page (header.bgImage) specific styles: switch visible text to dark/black with a unique look */
+header.bgImage .navbar-nav a {
+  color: #111; /* dark nav links */
+}
+header.bgImage .navbar-nav a::before {
+  background-color: #111;
+}
+/* Add subtle overlay to header for consistent text contrast against image */
+header.bgImage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* overlay removed to show the original header image without a dark shadow */
+  background: transparent;
+  pointer-events: none;
+  z-index: 1;
+}
+header.bgImage .navbar-nav a:hover {
+  color: #000;
+}
+header.bgImage .navbar-header a h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #000;
+  letter-spacing: 1px;
+  font-weight: 700;
+  display: inline-block;
+}
+header.bgImage .jumbotron {
+  color: #111;
+  text-shadow: none;
+}
+
+/* Centered CTA box on header */
+.header-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(100vh - 140px); /* leave space for navbar */
+  pointer-events: none; /* allow clicks to pass through if needed */
+}
+.header-cta-box {
+  pointer-events: auto;
+  background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(245,250,250,0.86));
+  border: 1px solid rgba(10,90,67,0.06);
+  padding: 20px 34px;
+  margin-top: 120px; /* nudge CTA downward */
+  border-radius: 14px;
+  box-shadow: 0 14px 36px rgba(3,26,42,0.12);
+  text-align: center;
+  max-width: 80%;
+  z-index: 5; /* render above header overlay */
+}
+.header-cta-box h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #0b2540;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+@media (min-width: 768px) {
+  .header-cta-box h1 { font-size: 38px; }
+  .header-cta { height: calc(100vh - 120px); }
+}
+/* Scroll-down arrow */
+.scroll-down {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 20px;
+  text-decoration: none;
+  pointer-events: auto;
+  z-index: 60;
+}
+.scroll-arrow {
+  display: inline-block;
+  font-size: 28px;
+  color: #fff;
+  background: var(--accent-gradient);
+  padding: 8px 12px;
+  border-radius: 20px;
+  box-shadow: 0 10px 28px rgba(3,26,42,0.16);
+  animation: bounce 2s infinite;
+}
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+  40% { transform: translateX(-50%) translateY(-8px); }
+  60% { transform: translateX(-50%) translateY(-4px); }
+}
+/* decorative stars inside buttons: hidden by default, visible on hover with glow */
+.stars {
+  display: none;
+}
+button:hover .stars,
+.header-cta-box button:hover .stars,
+.header-cta-box .button-link:hover .stars {
+  display: block;
+  filter: drop-shadow(0 0 10px #fffdef);
+}
+header .nav navbar-nav navbar-right .btnlogout a {
+  color: #000;
+}
+header .button-link {
+  background: #fff;
+  color: #000 !important;
+  border: 1px solid rgba(0,0,0,0.12);
+}
+
+/* Ensure navbar links are readable on light/white header backgrounds */
+header.bgImage .navbar-nav a,
+header.bgImage .navbar-nav a strong,
+header.bgImage .navbar-nav li a {
+  color: #000 !important;
+}
+header.bgImage .navbar-nav a:hover,
+header.bgImage .navbar-nav a strong:hover,
+header.bgImage .navbar-nav li a:hover {
+  color: #111 !important;
+}
+/* Make the login/admin button visible on light header */
+/* Keep Bootstrap's default button appearance on light header backgrounds so Login stays unchanged */
+header.bgImage .navbar-nav .btn.btn-default {
+  color: inherit;
+  background-color: inherit;
+  border-color: inherit;
 }
 
 /*horizontal line style for footer*/
@@ -250,3 +440,112 @@ textarea {
 .container .btn {
   margin-top: 10px;
 }
+
+/* ================= Modern UI Enhancements =================
+   The following block modernizes styling while preserving existing
+   class names and layout. Read comments for rationale.
+   - Smooth transitions
+   - Depth through shadows and scaling
+   - Better typography hierarchy
+   - Glassmorphism for cards/containers
+   - Polished inputs and forms
+   - Responsive tweaks
+============================================================ */
+
+/* Typography hierarchy */
+h1 { font-family: 'Poppins', 'Inter', sans-serif; font-size: 2.25rem; line-height:1.1; color:var(--primary-900); margin-bottom:0.6rem; }
+h2 { font-family: 'Poppins', 'Inter', sans-serif; font-size:1.5rem; color:var(--primary-900); margin-bottom:0.5rem; }
+h3 { font-family: 'Inter', sans-serif; font-size:1.125rem; color:var(--primary-900); margin-bottom:0.4rem; }
+p, li { font-size:0.98rem; color: #334; line-height:1.6; }
+a { color: var(--primary-900); text-decoration: none; transition: color var(--ease); }
+
+/* Buttons: soft gradient, rounded, smooth hover + scale */
+.btn, .button-link {
+  border-radius: 10px;
+  transition: transform var(--ease), box-shadow var(--ease), background var(--ease), opacity var(--ease);
+  will-change: transform;
+}
+.btn.btn-default, .button-link {
+  background: linear-gradient(180deg, #ffffff 0%, #f7f7f7 100%);
+  border: 1px solid rgba(11,37,64,0.06);
+  color: #0b2540;
+  padding: 10px 16px;
+  box-shadow: var(--shadow-1);
+}
+.btn.btn-default:hover, .button-link:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: var(--shadow-2);
+  /* hover to accent gradient for better visual emphasis */
+  background: var(--accent-gradient);
+  color: #fff !important;
+  border-color: rgba(10,160,127,0.14);
+}
+
+/* subtle card/glass effect for containers and cards */
+.card, .subcontent, .content, .footerContent, .modal-content {
+  background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(244,250,248,0.95));
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+  padding: 18px;
+  border: 1px solid rgba(10,90,67,0.04);
+}
+
+/* inputs & form controls */
+input[type="text"], input[type="email"], input[type="password"], textarea, select {
+  border: 1px solid rgba(11,37,64,0.08);
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: box-shadow var(--ease), border-color var(--ease), transform var(--ease);
+}
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  box-shadow: 0 6px 20px rgba(11,37,64,0.12);
+  border-color: rgba(11,37,64,0.22);
+}
+
+/* Navbar modern underline animation for links */
+header .navbar-nav a {
+  position: relative;
+}
+header .navbar-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 3px;
+  /* stronger accent gradient for active/hover underline */
+  background: var(--accent-gradient);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 220ms cubic-bezier(.2,.8,.2,1), opacity 200ms ease;
+  opacity: 0.95;
+}
+header .navbar-nav a:hover::after { transform: scaleX(1); }
+
+/* Cards inside event listing keep subtle hover lift */
+.event-card, .table-hover tbody tr {
+  transition: transform var(--ease), box-shadow var(--ease);
+}
+.event-card:hover, .table-hover tbody tr:hover { transform: translateY(-6px); box-shadow: var(--shadow-2); }
+
+/* Header CTA box: refine glass + shadow */
+.header-cta-box { background: rgba(255,255,255,0.92); padding: 22px 34px; border-radius: 14px; }
+.header-cta-box h1 { font-size: 32px; color: var(--primary-900); }
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  h1 { font-size: 1.6rem; }
+  .header-cta-box { padding: 14px 20px; margin-top: 40px; }
+  header .navbar { padding-top: 12px; padding-bottom: 8px; }
+}
+@media (max-width: 576px) {
+  .header-cta { height: auto; padding: 30px 10px; }
+  .header-cta-box h1 { font-size: 20px; }
+  header .navbar-nav > li + li > a.button-link { margin-left: 6px; }
+}
+
+/* small accessibility note: ensure focus states */
+a:focus, button:focus, input:focus { outline: 3px solid rgba(11,37,64,0.08); outline-offset: 2px; }
+
+/* End of modern UI enhancements */

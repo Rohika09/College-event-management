@@ -30,7 +30,7 @@ $result = mysqli_query($conn, "
                 <table class="table table-hover">
                     <thead>
                         <tr>
-                            <th>USN</th>
+                            <th>Admission No.</th>
                             <th>Name</th>
                             <th>Branch</th>
                             <th>Sem</th>

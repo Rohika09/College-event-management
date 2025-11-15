@@ -7,7 +7,7 @@ $usn = isset($_POST['usn']) ? $_POST['usn'] : '';
 $usn = trim($usn); // Trim whitespace
 
 if (empty($usn)) {
-    echo "<div class='content'><div class='container'><p>Please enter a valid USN.</p></div></div>";
+    echo "<div class='content'><div class='container'><p>Please enter a valid Admission No.</p></div></div>";
     include 'utils/footer.php';
     exit; // Stop further execution
 }

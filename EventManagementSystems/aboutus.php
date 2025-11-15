@@ -23,7 +23,7 @@
     <div class="col-md-12">
         <h1>About Us</h1>
         <p>
-            Our college Mission is to impart quality technical education and higher moral ethics associated with skilled training to suit the modern day technology with innovative concepts, so as to learn to lead the future with full confidence.
+            Our college (ANITS) Mission is to impart quality technical education and higher moral ethics associated with skilled training to suit the modern day technology with innovative concepts, so as to learn to lead the future with full confidence.
         </p>
     </div>
     <hr class="blueline">

@@ -11,7 +11,7 @@
 <body>
     <?php require 'utils/header.php'; ?> <!-- Include header content from utils/header.php -->
     <div class="content"><!-- Body content holder -->
-        <div class="container">
+        <div id="main-content" class="container">
             <div class="col-md-12"><!-- Body content title holder with 12 grid columns -->
                 <h1 style="color:#000080; font-size:42px; font-weight:bold;">REGISTER YOUR FAVORITE EVENTS</h1><!-- Body content title -->
             </div>
@@ -111,6 +111,31 @@
                             </p>
                             <br><br>
                             <a class="btn btn-default" href="viewEvent.php?id=4"><span class="glyphicon glyphicon-circle-arrow-right"></span> View Off-Stage Events</a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Entrepreneurship Events Section -->
+            <div class="container">
+                <div class="col-md-12">
+                    <hr>
+                </div>
+            </div>
+
+            <div class="row">
+                <section>
+                    <div class="container">
+                        <div class="col-md-6">
+                            <img src="https://media.istockphoto.com/id/828435512/photo/standing-businessman-who-looks-various-graphics-of-business-internet-of-things-information.jpg?s=1024x1024&w=is&k=20&c=8ddPFsiYrH5ygvKoavnDux4An3BZpt4_sCG_ToZOPys=" class="img-responsive">
+                        </div>
+                        <div class="subcontent col-md-6">
+                            <h1 style="color:#003300; font-size:38px;"><u><strong>Entrepreneurship Events</strong></u></h1>
+                            <p>
+                                SHOWCASE YOUR BUSINESS IDEAS AND NETWORK WITH MENTORS IN OUR ENTREPRENEURSHIP EVENTS!
+                            </p>
+                            <br><br>
+                            <a class="btn btn-default" href="viewEvent.php?id=5"><span class="glyphicon glyphicon-circle-arrow-right"></span> View Entrepreneurship Events</a>
                         </div>
                     </div>
                 </section>

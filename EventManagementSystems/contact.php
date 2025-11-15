@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <title>Preranothsava</title>
+    <title>ANITS</title>
     <!-- Include necessary CSS stylesheets -->
     <?php require 'utils/styles.php'; ?>
 </head>
@@ -25,7 +25,7 @@
         
         <div class="container">
             <div class="col-md-6 contacts">
-                <h1 style="color:#000080; font-size:42px; font-weight:bold;"><span class="glyphicon glyphicon-user"></span> College</h1>
+                <h1 style="color:#000080; font-size:42px; font-weight:bold;"><span class="glyphicon glyphicon-user"></span> ANITS</h1>
                 <p>
                     <span class="glyphicon glyphicon-envelope"></span> Email: <a href="mailto:collegeevent@gmail.com">collegeevent@gmail.com</a><br>
                     <span class="glyphicon glyphicon-phone"></span> Mobile: <a href="tel:+1234567890">1234567890</a>

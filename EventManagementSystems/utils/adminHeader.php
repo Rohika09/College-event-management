@@ -5,7 +5,7 @@
     <title>Preranothsava_adminPage</title>
     <style>
         .bgImage {
-            background-image: url('images/1.jpg');
+            background-image: url('https://cache.careers360.mobi/media/article_images/2024/6/25/anits-visakhapatnam-management-quota.jpg');
             background-size: cover;
             background-position: center center;
             height: 50vh;

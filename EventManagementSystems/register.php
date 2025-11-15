@@ -120,8 +120,8 @@
                 <hr>
                 <form method="POST" action="">
                     <!-- Registration form -->
-                    <label>Student USN:</label><br>
-                    <input type="text" name="usn" class="form-control" placeholder="Enter Your USN" required><br>
+                    <label>Student Admission No.:</label><br>
+                    <input type="text" name="usn" class="form-control" placeholder="Enter Your Admission No." required><br>
 
                     <label>Student Name:</label><br>
                     <input type="text" name="name" class="form-control" placeholder="Enter Your Name" required><br>

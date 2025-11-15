@@ -21,9 +21,9 @@
             <div class="col-md-6 col-md-offset-3">
                 <form action="RegisteredEvents.php" class="form-group" method="POST">
                     <div class="form-group">
-                        <label for="usn">Student USN:</label>
+                        <label for="usn">Student Admission No.:</label>
                         <!-- Add watermark text inside the input field -->
-                        <input type="text" id="usn" name="usn" class="form-control" placeholder="Enter USN" required>
+                        <input type="text" id="usn" name="usn" class="form-control" placeholder="Enter Admission No." required>
                     </div>
                     <br>
                     <button type="submit" class="btn btn-default">Login</button>
